@@ -20,11 +20,43 @@ Un sistema reputacional basado en la tecnología *ai-di* de identidad digital so
 
 Se prevé que esta solución se constituya en un componente clave de la solución [Avaldao](https://github.com/ACDI-Argentina/avaldao/wiki) que *El Futuro está en el Monte* está construyendo en colaboración con ACDI e IOVLab, aportando la herramienta de generación también de credenciales verificables de cumplimiento de compromisos financieros.
 
+## Ubicación geográfica y área de influencia de la iniciativa
 
+Se prevé ejecutar una prueba piloto en la provincia de Salta para luego comenzar a expandirlo en toda la región de acción de la red. Hoy *El Futuro está en el Monte* se encuentra en el Chaco salteño, Chaco (Impenetrable), Formosa (región Oeste), Jujuy (Dto. Santa Barbara), Santiago del Estero, Tucuman (región sudeste) y norte de Santa Fe.
+Dependiendo de las características de la solución que se desarrolle, se podría extender la solución a las comunidades del Gran Chaco Boliviano y Paraguayo donde también se tienen acciones.
 
+## Organización responsable de la ejecución de los fondos (ANR)
 
+Fundación PRONORTE.
+Fundación PRONORTE es una organización aliada de la red *El Futuro está en el Monte*. En la actualidad está ejecutando un proyecto financiado por la Unión Europea con foco en Salta y Jujuy, el cual se prevé que sea la contraparte del presente proyecto. El mencionado proyecto tiene como objetivo contribuir a la resiliencia económica de las organizaciones indígenas y campesinas de las provincias de Salta y Jujuy a partir de la innovación social, tecnológica y de las producciones basadas en la naturaleza.
 
+## Coordinación con otras organizaciones e instituciones asociadas
 
+Organizaciones de base, organizaciones civiles y actores públicos y privados que integran la iniciativa *El Futuro está en el Monte*.
+En particular, por las características de la solución y la zona de ejecución de la fase piloto, se coordinará especialmente a nivel de territorio con Fundación Gran Chaco, Fundación PRONORTE, INTA y Secretaría de Agricultura Familiar que son organizaciones que estarían en condiciones de generar credenciales mientras que ACDI liderará el desarrollo técnico.
 
+## Área de enfoque
 
-Proyecto de Identidad Digital basada en Identidad Auto-Soberana. Solución sobre plataforma [DIDI](https://docs.didi.org.ar).
+Inclusión financiera / Resiliencia climática.
+
+## Beneficiarios del proyecto
+
+4.624 emprendedoras y emprendedores de la iniciativa *El Futuro está en el Monte*.
+
+## Precisión experiencia piloto
+
+Localización: Provincia de Salta, región Chaco Salteño (Departamento Rivadavia)
+Se involucrará en el diseño e implementación a técnicas y técnicos locales y 30 productoras/es que pertenecen a 7 organizaciones campesinas con mayor antigüedad en la zona. Las actividades priorizadas en esta primera fase será la ganadería (mayor y menor). 
+Sobre estas organizaciones se estuvieron realizando los últimos años diversas inversiones con diferentes instituciones que podrían registrar las primeras credenciales:
+
+| Información | Emisor de credencial verificables |
+| ------------- | ------------- |
+| Grado de participación en una Organización (ser parte de una comunidad genera resiliencia) | Organizaciones de Base (Asociaciones y Cooperativas)  |
+| Formación en prácticas de producción adaptativas | Organizaciones Civiles: Fundación Gran Chaco, Fundación PRONORTE, ACDI. Instituciones: INTA |
+| Implementación de prácticas o tecnologías: Ganaderías: - tecnologías para captura y uso del agua. - manejo de bosque nativo. - reservas / suplementación
+| Organizaciones Civiles: Fundación Gran Chaco, Fundación PRONORTE, ACDI. Instituciones: INTA |
+| - Uso aplicaciones para el acceso a asistencia técnica y calendarios productivos. | Gran Chaco PROAPT |
+| - sistemas de ventas comunitarios. | Organizaciones de Base (Asociaciones y Cooperativas) |
+
+También en esta región se han realizado avances a nivel de territorio en definición de riesgo climáticos y sistemas de alertas temprana, por lo cual se podría estar registrando información de contexto en función de los mapas de riesgos y la ubicación de la unidad productiva, si participa de los sistemas de alerta temprana, entre otros.
+En el proceso de diseño de la solución se prevé involucrar aliados (organizaciones e instituciones, públicas y privadas) del sector de las finanzas. El objetivo es hacerlos partícipes del proceso de diseño, para conocer sus demandas de información que le exigen sus sistemas internos de calificación crediticia y así poder definir las credenciales adecuadas. Se prevé involucrar en principio a: Banco Macro, Banco Nación Argentina, Sumatoria y organizaciones de microcrédito que pertenecen a la red.
