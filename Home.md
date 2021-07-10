@@ -18,7 +18,7 @@ En este sentido, la propuesta busca generar una solución tecnológica que permi
 
 Un sistema reputacional basado en la tecnología *ai-di* de identidad digital soberana que permita asignar a productoras y productores de *El Futuro está en el Monte* credenciales verificables que den cuenta de sus avances en la aplicación de prácticas que mejoran su resiliencia climática y les permita brindar información de su riesgo climático a instituciones financieras y comercios con la finalidad de mejorar su acceso al crédito.
 
-Se prevé que esta solución se constituya en un componente clave de la solución [Avaldao](https://github.com/ACDI-Argentina/avaldao/wiki) que *El Futuro está en el Monte* está construyendo en colaboración con ACDI e IOVLab, aportando la herramienta de generación también de credenciales verificables de cumplimiento de compromisos financieros.
+Se prevé que esta solución se constituya en un componente clave de la solución [AVALDAO](https://github.com/ACDI-Argentina/avaldao/wiki) que *El Futuro está en el Monte* está construyendo en colaboración con ACDI e IOVLab, aportando la herramienta de generación también de credenciales verificables de cumplimiento de compromisos financieros.
 
 ## Ubicación geográfica y área de influencia de la iniciativa
 
@@ -60,3 +60,34 @@ Sobre estas organizaciones se estuvieron realizando los últimos años diversas 
 
 También en esta región se han realizado avances a nivel de territorio en definición de riesgo climáticos y sistemas de alertas temprana, por lo cual se podría estar registrando información de contexto en función de los mapas de riesgos y la ubicación de la unidad productiva, si participa de los sistemas de alerta temprana, entre otros.
 En el proceso de diseño de la solución se prevé involucrar aliados (organizaciones e instituciones, públicas y privadas) del sector de las finanzas. El objetivo es hacerlos partícipes del proceso de diseño, para conocer sus demandas de información que le exigen sus sistemas internos de calificación crediticia y así poder definir las credenciales adecuadas. Se prevé involucrar en principio a: Banco Macro, Banco Nación Argentina, Sumatoria y organizaciones de microcrédito que pertenecen a la red.
+
+## Integraciones tecnológicas y articulación de acciones
+
+[AVALDAO](https://github.com/ACDI-Argentina/avaldao/wiki): ACDI, en el marco de *El Futuro está en el Monte*, con la cooperación de IOVLab se encuentra trabajando en el desarrollo de una solución de garantías basadas en blockchain para impulsar el crédito comercial. Hasta el momento sólo se realizó una prueba de concepto en la provincia del Chaco en la cual 20 familias accedieron a crédito comercial para adquirir materiales de construcción para resolver el problema de acceso al agua. Recientemente (Abril 2021) se ha comenzado a desarrollar la parte tecnológica de la solución. La información reputacional de riesgo climático será también de interés de los comercios.
+Por otro lado, AVALDAO necesita contar con un componente de reputación de las/os beneficiarias/os a los cuales les sale de garantía, por lo cual la solución que desarrollará este proyecto será una pieza clave para AVALDAO.
+
+GREEN RECOVERY: es un proyecto que está ejecutando Fundación PRONORTE en alianza con ACDI en Salta y Jujuy financiado por la Unión Europea para impulsar las producciones basadas en la naturaleza. Este proyecto comenzó en el mes de Abril 2021 y desplegará una red de técnicas/os y alianzas institucionales y con los dos gobiernos provinciales que permitirá asegurar el soporte técnico en el territorio del piloto y el involucramiento de las instituciones potenciales generadoras de credenciales.
+
+GRAN CHACO NANUM: BID Lab está cofinanciando una operación ejecutada por la Fundación AVINA que prevé extender la conectividad y soluciones digitales a 5.000 mujeres de la región del Gran Chaco. La red de Centros Nanum (en la actualidad son 20, se prevén 30 más en los próximos 2,5 años) serán clave para la fase de escalabilidad de la solución de identidad soberana.
+
+## Matriz de resultados
+
+| Al mes 3 | Al mes 7 | Al mes 9 | Meta | Fuente |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Definición de la Solución | | | Un documento que reúna el proceso de definición así como el plan de desarrollo tecnológico | Github |
+| | Primera Versión de la Solución | | Una aplicación que responda a los criterios de diseño | - Documentación en GitHub - Aplicación |
+| | | Piloto implementado | 30 productores con ID soberana y con credenciales | Descargas y visualización |
+
+## Esquema de hitos
+
+| No. de hito | Descripción del hito| Método de Verificación | Fecha estimada de cumplimiento |
+| ------------- | ------------- | ------------- | ------------- |
+| 1 | Se ha ejecutado un proceso Empatía, Definición e Ideación que se encuentra documentado. | Documento en GitHub | 30 de Septiembre 2021 |
+| 2 | Se cuenta con un MVP | Aplicación	| 31 de Enero 2021 |
+| 3 | 30 primeros usuarios testeando la solución | Reportes de descarga y uso | 31 de Marzo 2021 |
+
+## Recursos requeridos
+
+- Desarrollo de la solución: se conformará un equipo técnico integrado por 4 desarrolladores y un UX, todos a tiempo parcial durante 12 meses que trabajarán tanto a nivel de la solución como de los sistemas y bases periféricos que se requieran.
+- Implementación: se conformará un equipo técnico territorial conformado por 3 técnicas/os a tiempo parcial durante 12 meses que realizarán las capacitaciones, implementaciones y articulaciones territoriales con las organizaciones e instituciones.
+- Coordinación: una persona a tiempo parcial durante 8 meses que estará a cargo de la coordinación y seguimiento de todas las acciones.
