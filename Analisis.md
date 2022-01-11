@@ -1,6 +1,6 @@
 # Análisis
 
-Documentación sobre el análisis de la solución de [Identidad Digital].
+Documentación sobre el análisis de la solución de *Identidad Digital*.
 
 ## Actores
 
