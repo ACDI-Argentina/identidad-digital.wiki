@@ -18,8 +18,6 @@ En este sentido, la propuesta busca generar una solución tecnológica que permi
 
 Un sistema reputacional basado en la tecnología *ai-di* de identidad digital soberana que permita asignar a productoras y productores de *El Futuro está en el Monte* credenciales verificables que den cuenta de sus avances en la aplicación de prácticas que mejoran su resiliencia climática y les permita brindar información de su riesgo climático a instituciones financieras y comercios con la finalidad de mejorar su acceso al crédito.
 
-Se prevé que esta solución se constituya en un componente clave de la solución [AVALDAO](https://github.com/ACDI-Argentina/avaldao/wiki) que *El Futuro está en el Monte* está construyendo en colaboración con ACDI e IOVLab, aportando la herramienta de generación también de credenciales verificables de cumplimiento de compromisos financieros.
-
 ## Ubicación geográfica y área de influencia de la iniciativa
 
 Se prevé ejecutar una prueba piloto en la provincia de Salta para luego comenzar a expandirlo en toda la región de acción de la red. Hoy *El Futuro está en el Monte* se encuentra en el Chaco salteño, Chaco (Impenetrable), Formosa (región Oeste), Jujuy (Dto. Santa Barbara), Santiago del Estero, Tucuman (región sudeste) y norte de Santa Fe.
@@ -62,9 +60,6 @@ También en esta región se han realizado avances a nivel de territorio en defin
 En el proceso de diseño de la solución se prevé involucrar aliados (organizaciones e instituciones, públicas y privadas) del sector de las finanzas. El objetivo es hacerlos partícipes del proceso de diseño, para conocer sus demandas de información que le exigen sus sistemas internos de calificación crediticia y así poder definir las credenciales adecuadas. Se prevé involucrar en principio a: Banco Macro, Banco Nación Argentina, Sumatoria y organizaciones de microcrédito que pertenecen a la red.
 
 ## Integraciones tecnológicas y articulación de acciones
-
-[AVALDAO](https://github.com/ACDI-Argentina/avaldao/wiki): ACDI, en el marco de *El Futuro está en el Monte*, con la cooperación de IOVLab se encuentra trabajando en el desarrollo de una solución de garantías basadas en blockchain para impulsar el crédito comercial. Hasta el momento sólo se realizó una prueba de concepto en la provincia del Chaco en la cual 20 familias accedieron a crédito comercial para adquirir materiales de construcción para resolver el problema de acceso al agua. Recientemente (Abril 2021) se ha comenzado a desarrollar la parte tecnológica de la solución. La información reputacional de riesgo climático será también de interés de los comercios.
-Por otro lado, AVALDAO necesita contar con un componente de reputación de las/os beneficiarias/os a los cuales les sale de garantía, por lo cual la solución que desarrollará este proyecto será una pieza clave para AVALDAO.
 
 GREEN RECOVERY: es un proyecto que está ejecutando Fundación PRONORTE en alianza con ACDI en Salta y Jujuy financiado por la Unión Europea para impulsar las producciones basadas en la naturaleza. Este proyecto comenzó en el mes de Abril 2021 y desplegará una red de técnicas/os y alianzas institucionales y con los dos gobiernos provinciales que permitirá asegurar el soporte técnico en el territorio del piloto y el involucramiento de las instituciones potenciales generadoras de credenciales.
 
