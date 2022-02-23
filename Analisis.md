@@ -22,6 +22,18 @@ Algunas entidades propuestas de emisores son las siguientes con sus respectivos 
 
 #### COOPSOL
 
+Posee un sistema de trazabilidad de miel y colmenas. Además cuenta con un sistema contable (COINAMI y excel) con información de productores (dni, evaluación socioeconómica, historial crediticio y de pagos, estado de situación de colmenas). Tienen papelizado el historial crediticio de los productores.
+
+Información con la cuentan:
+
+- Aval de palabra de un líder local
+- Pago de créditos a Coopsol
+- Evaluación Socio-Económica del Emprendedor 
+- Cantidad de colmenas y estado de las mismas
+- Copia de DNI
+- Colmenas bajo sistema orgánica
+- Resiliencia climática: carga de datos en el sistema de trazabilidad
+
 Tipo: *Membresía* y *Producción*
 
 ![Credencial COOPSOL](./images/credencial-coopsol.svg)
