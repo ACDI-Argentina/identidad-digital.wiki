@@ -18,10 +18,15 @@ En este sentido, la propuesta busca generar una solución tecnológica que permi
 
 Un sistema reputacional basado en la tecnología *ai-di* de identidad digital soberana que permita asignar a productoras y productores de *El Futuro está en el Monte* credenciales verificables que den cuenta de sus avances en la aplicación de prácticas que mejoran su resiliencia climática y les permita brindar información de su riesgo climático a instituciones financieras y comercios con la finalidad de mejorar su acceso al crédito.
 
+El proyecto también busca generarles a productoras y productores un historial de pagos o crediticio que hoy en día carecen debido a su economía informal. Esto generará mayor confiabilidad a las instituciones financieras, compañías aseguradoras y comercios a la hora de ofrecer servicios y bienes. 
+
 ## Ubicación geográfica y área de influencia de la iniciativa
 
-Se prevé ejecutar una prueba piloto en la provincia de Salta para luego comenzar a expandirlo en toda la región de acción de la red. Hoy *El Futuro está en el Monte* se encuentra en el Chaco salteño, Chaco (Impenetrable), Formosa (región Oeste), Jujuy (Dto. Santa Barbara), Santiago del Estero, Tucuman (región sudeste) y norte de Santa Fe.
-Dependiendo de las características de la solución que se desarrolle, se podría extender la solución a las comunidades del Gran Chaco Boliviano y Paraguayo donde también se tienen acciones.
+Actualmente, el *Futuro está en el Monte* cuenta con presencia en el *Gran Chaco Americano* de acuerdo al siguiente detalle: en la provincia de Tucumán, tiene presencia en comunidades de la región sudeste (Departamento Graneros); en Jujuy, en la región oeste (Departamento Santa Bárbara); en Salta, en la región oeste conocida como “Chaco Salteño” (Departamento Rivadavia); en Formosa, en la región oeste (Departamentos de Matacos, Ramón Lista, Bermejo y Patiño); en Chaco, en la zona conocida como el “Impenetrable” (Departamentos Güemes y San Martín); en Santiago del Estero, en la región centro-norte (Departamentos Alberdi, Copo, Figueroa, Moreno y también en varios departamentos alrededor de la capital de Santiago y la localidad de La Banda); y por último, en Santa Fe, en la región noreste (Departamentos de San Javier, Vera y 9 de Julio). Las comunidades que componen este movimiento se caracterizan por ser de índole rural, alejadas de los centros urbanos, donde la presencia de instituciones financieras es escasa o prácticamente nula en estos territorios. 
+
+La ejecución de la prueba piloto se prevé realizar con las comunidades de **Santiago del Estero** que se encuentran coordinadas por la cooperativa *COOPSOL*. Estas comunidades se dedican mayoritariamente al ecosistema apícola, cuentan con experiencia en créditos comerciales y personales otorgados por *COOPSOL*. Los créditos comerciales a los cuales acceden cuentan con la particularidad que siguen el ciclo de la cosecha de la miel, de aproximadamente 6 meses, es decir, la devolución del préstamo no se realiza en cuotas mensuales sino que se efectúa contra cosecha, luego de pasado el plazo mencionado. 
+Los integrantes de esta cooperativa son mayoritariamente hombres, conforman una población no bancarizada y con asistencia de subsidios. Presentan necesidades de capacitación en alfabetización digital y servicios financieros. Por otra parte, presentan acceso a conectividad digital, pero carecen de uso de billeteras digitales. 
+Finalizada la prueba piloto, se encuentra previsto la expansión del proyecto a toda la región de acción de la red del Futuro está en el Monte. Dependiendo de las características de la solución que se desarrolle, se podría extender la solución a las comunidades del Gran Chaco Boliviano y Paraguayo donde también se tienen acciones.
 
 ## Organización responsable de la ejecución de los fondos (ANR)
 
@@ -30,8 +35,7 @@ Fundación PRONORTE es una organización aliada de la red *El Futuro está en el
 
 ## Coordinación con otras organizaciones e instituciones asociadas
 
-Organizaciones de base, organizaciones civiles y actores públicos y privados que integran la iniciativa *El Futuro está en el Monte*.
-En particular, por las características de la solución y la zona de ejecución de la fase piloto, se coordinará especialmente a nivel de territorio con Fundación Gran Chaco, Fundación PRONORTE, INTA y Secretaría de Agricultura Familiar que son organizaciones que estarían en condiciones de generar credenciales mientras que ACDI liderará el desarrollo técnico.
+Para el proceso de identificación de los potenciales actores involucrados en el proyecto se tuvo en cuenta la red institucional existente del *Futuro está en el Monte*, conformada por ONG´s, asociaciones, cooperativas, entre otras, con presencia y conocedoras de la zona territorial donde se asientan las comunidades de productores. A su vez, se tuvo como premisa cubrir un amplio espectro de actores del ámbito de los microcréditos y/o microseguros para lo cual se contactó a un total de 57 instituciones/redes de instituciones/organizaciones del ámbito público y privado, de alcance local, provincial, regional, nacional e internacional, como ser, bancos comerciales, organismos estatales e internacionales, plataformas de financiamiento colectivo, organizaciones del tercer sector, *Instituciones de Microfinanzas (IMF)*, compañías aseguradoras dedicadas a los microseguros y *Sociedades de Garantía Recíproca (SGR)*.
 
 ## Área de enfoque
 
@@ -41,29 +45,57 @@ Inclusión financiera / Resiliencia climática.
 
 4.624 emprendedoras y emprendedores de la iniciativa *El Futuro está en el Monte*.
 
+## Criterios tomados en cuenta para la elección de los productores y los actores financieros de la prueba piloto 
+
+- **Conectividad**
+
+Se priorizó la elección de comunidades con mayores facilidades de conexión a la fecha, entendiendo por ello al uso de una red de conexión estable y de la mejor calidad posible.
+
+- **Equipamiento**
+
+La calidad de los equipos móviles siempre son una restricción para la instalación de app por la baja disponibilidad de memoria libre, sistemas operativos no actualizados, cámaras que no funcionan para hacer verificaciones biométricas, etc. Las personas optimizan sus teléfonos y suelen eliminar las app que no le dan uso frecuente. 
+
+- **Educación financiera**
+
+Todos las organizaciones/instituciones contactadas coincidieron en la necesidad de contar con productores con educación financiera, a fines de garantizar la correcta utilización de los servicios y productos financieros ofrecidos. Para ello, se priorizó la población con experiencia en solicitudes de créditos o conocimiento en la materia, o bien se encuentra previsto la realización de capacitaciones en el marco de los *Centros Nanum* o el *Programa “SEEDRAIN”* llevado a cabo por ACDI.
+
+- **Plataforma o billetera digital para las operaciones**
+
+Asimismo, se priorizaron aquellos actores financieros que ofrecen sus servicios a través de billeteras, aplicativos o plataformas digitales, considerando que el Gran Chaco es una zona “financieramente aislada”, desprovista de la presencia de sucursales de bancos tradicionales.
+
+- **Organización territorial de apoyo y referencia**
+
+Otro punto destacado es la necesidad de articular con una organización zonal para todo lo referente al trato con productores y el otorgamiento de créditos, es decir la necesidad de contar con un historial de información de reputación provisto por las organizaciones intermedias, además de poder transferir ciertos procesos para reducir los costos de transacción.
+
+- **pertenencia del productor a una organización intermedia**
+
+A los fines de aumentar la confiabilidad del productor, se detectó la necesidad de que se pueda acreditar la pertenencia de éste a una organización intermedia (ej. cooperativa, asociación de hecho, etc.) que otorgue respaldo o garantías frente a la institución financiera dadora del crédito. 
+
+- **Financiamiento**
+
+Se detectó una escasez de líneas de financiamiento o financiamiento suspendido de las *IMF* contactadas que imposibilitan su expansión hacia nuevas zonas o la ampliación de su cartera de clientes. Por lo tanto, se priorizó la elección de asociaciones que cuentan con financiamiento propio o con la posibilidad de recurrir a otras organizaciones con mayor capacidad financiera, como ser, *SUMATORIA* que además tiene productos adaptados para la región. 
+
+- **Demanda real de productos y servicios**
+
+Otro punto destacado por los actores es la necesidad de contar con una demanda real por parte de los productores, a efectos de ofrecer servicios o productos financieros que resulten atractivos para combatir una necesidad actual y de impacto, evitando productos prefabricados y/o de bajo interés para dichas comunidades. *SUMATORIA* es un ejemplo de cómo se pueden diseñar productos junto con las comunidades y organizaciones.  
+
+- **Costos y complejidades de operación**
+
+Por último, se destaca la necesidad de garantizar que la solución de identidad digital auto soberana que se implemente no requiera una alta demanda de recursos humanos de los actores emisores de credenciales.
+
 ## Precisión experiencia piloto
 
-Localización: Provincia de Salta, región Chaco Salteño (Departamento Rivadavia)
-Se involucrará en el diseño e implementación a técnicas y técnicos locales y 30 productoras/es que pertenecen a 7 organizaciones campesinas con mayor antigüedad en la zona. Las actividades priorizadas en esta primera fase será la ganadería (mayor y menor). 
-Sobre estas organizaciones se estuvieron realizando los últimos años diversas inversiones con diferentes instituciones que podrían registrar las primeras credenciales:
+Se optó por elegir a los siguientes actores para la implementación de la prueba piloto.
 
-| Información | Emisor de credencial verificables |
-| ------------- | ------------- |
-| Grado de participación en una Organización (ser parte de una comunidad genera resiliencia) | Organizaciones de Base (Asociaciones y Cooperativas)  |
-| Formación en prácticas de producción adaptativas | Organizaciones Civiles: Fundación Gran Chaco, Fundación PRONORTE, ACDI. Instituciones: INTA |
-| Implementación de prácticas o tecnologías: Ganaderías: - tecnologías para captura y uso del agua. - manejo de bosque nativo. - reservas / suplementación
-| Organizaciones Civiles: Fundación Gran Chaco, Fundación PRONORTE, ACDI. Instituciones: INTA |
-| - Uso aplicaciones para el acceso a asistencia técnica y calendarios productivos. | Gran Chaco PROAPT |
-| - sistemas de ventas comunitarios. | Organizaciones de Base (Asociaciones y Cooperativas) |
+Como actores validadores se destaca **SUMATORIA** por su presencia y adaptación de líneas de financiamiento sostenible y de impacto a los productores y emprendedores de la región del Gran Chaco, a través de su plataforma de inversión colectiva y diversos fondos de financiamiento. SUMATORIA fue pionera en la Argentina en ofrecer una propuesta de conexión entre los inversores “ambiental y socialmente conscientes” y los emprendedores u organizaciones que presentan un modelo de negocio de triple impacto (económico, social y ambiental), habitualmente ignorados por el sistema financiero tradicional.
 
-También en esta región se han realizado avances a nivel de territorio en definición de riesgo climáticos y sistemas de alertas temprana, por lo cual se podría estar registrando información de contexto en función de los mapas de riesgos y la ubicación de la unidad productiva, si participa de los sistemas de alerta temprana, entre otros.
-En el proceso de diseño de la solución se prevé involucrar aliados (organizaciones e instituciones, públicas y privadas) del sector de las finanzas. El objetivo es hacerlos partícipes del proceso de diseño, para conocer sus demandas de información que le exigen sus sistemas internos de calificación crediticia y así poder definir las credenciales adecuadas. Se prevé involucrar en principio a: Banco Macro, Banco Nación Argentina, Sumatoria y organizaciones de microcrédito que pertenecen a la red.
+Asimismo, se priorizará la articulación de SUMATORIA con la cooperativa **COOPSOL**, considerando la experiencia de aquélla con los créditos ofrecidos a los productores apícolas del Gran Chaco y su interés en continuar financiando el ecosistema de negocio apícola. Asimismo, COOPSOL se considera un actor propicio para el desarrollo -en forma coordinada con SUMATORIA- tanto del rol de validador como el de emisor de credenciales tomando en cuenta la capacidad técnica de aquélla para poder asumir dichos roles, el conocimiento del territorio, la presencia y accesibilidad de los referentes territoriales, su colaboración en la consolidación de la agrupación en el formato de cooperativa, y por último, la necesidad detectada de sus productores de acceder a un financiamiento de su actividad económica.
 
-## Integraciones tecnológicas y articulación de acciones
+De modo exploratorio, se trabajará también con **VARESE SEGUROS**, para el diseño de seguros climáticos de *Varese Seguros* para (en principio) el sector apícola.
 
-GREEN RECOVERY: es un proyecto que está ejecutando Fundación PRONORTE en alianza con ACDI en Salta y Jujuy financiado por la Unión Europea para impulsar las producciones basadas en la naturaleza. Este proyecto comenzó en el mes de Abril 2021 y desplegará una red de técnicas/os y alianzas institucionales y con los dos gobiernos provinciales que permitirá asegurar el soporte técnico en el territorio del piloto y el involucramiento de las instituciones potenciales generadoras de credenciales.
+La selección del sector apícola para la prueba de concepto permitirá también poner en acción 3 años de investigación y generación de información climática y de [resiliencia de la apicultura del Gran Chaco](https://www.dropbox.com/sh/i58luhr50ca6uvd/AADLUP_gx8ATmQE8X5636SY3a/Pagers?dl=0&preview=2019+01+18+-+3+Pager+APICULTURA+RESILIENTE+-+01.pdf&subfolder_nav_tracking=1) desarrollado por la iniciativa [Gran Chaco PROADAPT](http://www.granchacoproadapt.org/portal/principal/).
 
-GRAN CHACO NANUM: BID Lab está cofinanciando una operación ejecutada por la Fundación AVINA que prevé extender la conectividad y soluciones digitales a 5.000 mujeres de la región del Gran Chaco. La red de Centros Nanum (en la actualidad son 20, se prevén 30 más en los próximos 2,5 años) serán clave para la fase de escalabilidad de la solución de identidad soberana.
+Así se conformaría el primer modelo de **crédito con seguro climático** para el sector apícola facilitado por información reputacional sobre **identidades digitales auto soberanas**.
 
 ## Matriz de resultados
 
@@ -77,12 +109,6 @@ GRAN CHACO NANUM: BID Lab está cofinanciando una operación ejecutada por la Fu
 
 | No. de hito | Descripción del hito| Método de Verificación | Fecha estimada de cumplimiento |
 | ------------- | ------------- | ------------- | ------------- |
-| 1 | Se ha ejecutado un proceso Empatía, Definición e Ideación que se encuentra documentado. | Documento en GitHub | 30 de Septiembre 2021 |
-| 2 | Se cuenta con un MVP | Aplicación	| 31 de Enero 2021 |
-| 3 | 30 primeros usuarios testeando la solución | Reportes de descarga y uso | 31 de Marzo 2021 |
-
-## Recursos requeridos
-
-- Desarrollo de la solución: se conformará un equipo técnico integrado por 4 desarrolladores y un UX, todos a tiempo parcial durante 12 meses que trabajarán tanto a nivel de la solución como de los sistemas y bases periféricos que se requieran.
-- Implementación: se conformará un equipo técnico territorial conformado por 3 técnicas/os a tiempo parcial durante 12 meses que realizarán las capacitaciones, implementaciones y articulaciones territoriales con las organizaciones e instituciones.
-- Coordinación: una persona a tiempo parcial durante 8 meses que estará a cargo de la coordinación y seguimiento de todas las acciones.
+| 1 | Se ha ejecutado un proceso Empatía, Definición e Ideación que se encuentra documentado. | Documento en GitHub + Documentación técnica y funcional detallando las adaptaciones del modelo identificadas | 30 de Noviembre 2021 |
+| 2 | Se cuenta con un MVP y al menos un emisor productivo | Aplicación + documentación sobre el proceso de desarrollo | 30 de marzo de 2022 |
+| 3 | 30 primeros usuarios testeando la solución | Reportes de descarga y uso + código fuente en repositorios github de ong bitcoin argentina, público y con licencia creative commons 3.0 + documentación técnica y funcional final con conclusiones sobre proceso de implementación y prospectiva de mejora y escalamiento de la solución implementada | 30 de junio de 2022 |
