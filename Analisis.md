@@ -34,13 +34,15 @@ Las presentaciones de las credenciales son diversas. Siempre tienen el DID o ide
 
 Los actores que intervienen en el sistema son los siguientes:
 
-![Actores](./images/actores.svg)
+### Titular
 
-El actor emisor cumple un rol fundamental en la solución ya que es quien certifica que un titular cumple con ciertos atributos que un validador requiere para darle acceso a servicios financieros.
+![Actor - Titular](./images/actor-titular.svg)
 
-A continuación se detallan estos actores:
+Persona poseedora de una credencial verificable que certifica ciertos atributos de ésta.
 
 ### Emisor
+
+![Actor - Emisor](./images/actor-emisor.svg)
 
 Entidad responsable de la emisión de las credenciales verificables de las personas titulares.
 
@@ -56,6 +58,8 @@ Entidad responsable de la emisión de las credenciales verificables de las perso
 - Que posean credibilidad institucional
 
 ### Validador
+
+![Actor - Validador](./images/actor-validador.svg)
 
 Entidad receptora de la credencial verificable a través de la cual obtiene determinada información acerca de una persona, para poder brindarle sus servicios o determinados beneficios. El validador recibe las credenciales con la información verificada de manera veraz y eficiente, sin necesidad de contactarse con el emisor.
 
@@ -99,7 +103,7 @@ En función de lo antes dicho, se resume la información con la que cuentan:
 **Sistema de trazabilidad de miel y colmenas**
 
 - Cantidad de colmenas y estado de las mismas
-- Colmenas bajo sistema orgánica: consistente en una certificación privada que se obtiene luego de visitas anuales por parte de SENASA donde se constata la presencia o indicios de químicos o plásticos en la zona y se realizan verificaciones en planta que validan si la producción es orgánica o no ([@MIELWAYRA](https://www.instagram.com/mielwayra/?hl=en) es el producto orgánico comercializado por COOPSOL proveniente de las producciones apícolas del monte chaqueño).
+- Colmenas bajo sistema orgánica: consistente en una certificación privada que se obtiene luego de visitas anuales por parte de SENASA donde se constata la presencia o indicios de químicos o plásticos en la zona y se realizan verificaciones en planta que validan si la producción es orgánica o no ([@mielwayra](https://www.instagram.com/mielwayra/?hl=en) es el producto orgánico comercializado por COOPSOL proveniente de las producciones apícolas del monte chaqueño).
 - Resiliencia climática: el productor es el responsable de la carga de datos en el sistema de trazabilidad de sus reportes de producción, la localización georeferenciada de sus colmenas, la cantidad de colmenas y el manejo de las mismas. 
 
 **Sin registro documentado**
