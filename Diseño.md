@@ -1,4 +1,3 @@
-# Diseño
 
 Se partirá desde la solución desarrollada por [DiDi](https://didi.org.ar) considerando su cumplimiento a los principios de Identidad auto-soberana, su estado de madurez y [documentación](https://docs.didi.org.ar), así como los resultados de pre-evaluaciones con la [comunidad](https://proyectodidi.medium.com/identidad-digital-y-tecnolog%C3%ADas-descentralizadas-en-el-5to-encuentro-mundial-del-gran-chaco-fcedf3977ef5) y pre-evaluaciones en proyectos de [aplicación de la solución al sector rural](https://proyectodidi.medium.com/identidad-digital-resiliencia-clim%C3%A1tica-y-acceso-al-cr%C3%A9dito-proyecto-de-inclusi%C3%B3n-financiera-de-6c28cbf79ac).
 

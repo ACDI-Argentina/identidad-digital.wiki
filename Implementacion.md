@@ -1,4 +1,4 @@
-# Implementación
+
 De acuerdo a lo establecido en el diseño, la implementación de los componentes se lleva a cabo de la siguiente manera:
 
 ### Coopsol-Frontend  

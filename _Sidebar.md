@@ -1,6 +1,6 @@
 **Introducción**
 * [Presentación](Home)
 * [Análisis](Analisis)
-* [Diseño](Disenio)
+* [Diseño](Diseño)
 * [Implementación](Implementacion)
 * [Despliegue](Despliegue)

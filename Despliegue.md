@@ -1,4 +1,4 @@
-# Despliegue
+
 Para el despliegue se utiliza la herramienta ops segun lo detallado en [repositorio  deploy](https://github.com/ong-bitcoin-argentina/DIDI-SSI-Deploy-issuer), solamente se ha modificado el archivo docker-compose, para agregar dos contenedores con las siguientes imagenes:  
 ```
 didicoopsol/issuer-backend
