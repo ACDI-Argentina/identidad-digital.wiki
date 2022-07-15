@@ -1,0 +1,19 @@
+# Implementación
+De acuerdo a lo establecido en el diseño, la implementación de los componentes se lleva a cabo de la siguiente manera:
+
+### Coopsol-Frontend  
+Proyecto React desarrollado a partir del front de Semillas, al cual se le realizaron adaptaciones. [Link al proyecto en github]
+
+### Coopsol-Backend
+Disponible en [Link al repo de github].  
+Proyecto en node que expone una API Rest construida con Express. 
+Para el almacenamiento de datos utiliza una base MongoDB, por cuestiones de simplicidad se decidió utilizar el servicio de Mongo Atlas[Link] el cual proporciona una capa gratuita, que creemos que es suficiente para los datos que se espera almacenar.
+Ademas de la API Rest expuesta, consta de un servicio de web sockets que permite realizar notificaciones en tiempo real al frontend.
+
+### Modelo de autenticación
+Al momento de realizar el login, el backend coopsol, utiliza la ruta /user/login para autenticarse contra el backend del issuer y obtener un token el cual es devuelto al front, lo cual es ilustrado en la siguiente imagen:
+
+![](./images/coopsol-login.drawio.png) 
+
+Por el momento el backend coopsol se loguea con credenciales que son propias del proceso (usuario backend-coopsol). Este usuario esta asociado a un rol que tiene
+permisos CRUD sobre credenciales y templates. A futuro quizas sea conveniente considerar un modelo en el cual cada usuario tenga su propio registro con sus permisos asociados en el backend de coopsol. Por cuestiones de simplicidad se implemento de la forma antes mencionada.
