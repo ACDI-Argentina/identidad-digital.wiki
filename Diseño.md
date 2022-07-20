@@ -10,13 +10,13 @@ En base a las necesidades detectadas en la etapa de análisis, se decidió elegi
 
 Los componentes en amarillo son componentes propios de Coopsol, mientras que los verdes son propios del proyecto aidi.
 
-### Coopsol-Frontend  ([Repositorio](https://github.com/ong-bitcoin-argentina/ACDI-coopsol-issuer-frontend))
+### Coopsol-Frontend  
 Su responsabilidad es permitir la administración de credenciales, modelos de credenciales y productores a través de una interfaz gráfica amigable y sencilla. 
 Se decide construir este componente en lugar del proporcionado por didi, con el objectivo de lograr una adaptación a las necesidades particulares de Coopsol. 
 Utiliza los servicios proporcionados por coopsol-backend y didi-issuer-backend. 
 
 
-### Coopsol-Backend  ([Repositorio](https://github.com/ong-bitcoin-argentina/ACDI-coopsol-issuer-backend))
+### Coopsol-Backend  
 Las responsabilidades de este componente son las siguientes:
 
 * Implementación de la lógica de negocio y almacenamiento de los datos necesarios para la emisión de credenciales.
