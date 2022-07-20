@@ -5,7 +5,7 @@ De acuerdo a lo establecido en el diseño, la implementación de los componentes
 Proyecto React desarrollado a partir del front de Semillas, al cual se le realizaron adaptaciones. ([Repositorio](https://github.com/ong-bitcoin-argentina/ACDI-coopsol-issuer-frontend))
 
 ### Coopsol-Backend
-Disponible en el siguiente [Repositorio](https://github.com/ong-bitcoin-argentina/ACDI-coopsol-issuer-backend).
+Disponible en [Coopsol Backend](https://github.com/ong-bitcoin-argentina/ACDI-coopsol-issuer-backend).
 Proyecto en node que expone una API Rest construida con Express. 
 Para el almacenamiento de datos utiliza una base MongoDB, por cuestiones de simplicidad se decidió utilizar el servicio de [Mongo Atlas](https://www.mongodb.com/cloud/atlas/) el cual proporciona una capa gratuita, que creemos que es suficiente para los datos que se espera almacenar.
 Ademas de la API Rest expuesta, consta de un servicio de web sockets que permite realizar notificaciones en tiempo real al frontend.
