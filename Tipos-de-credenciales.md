@@ -1,0 +1,1 @@
+Describir en esta sección cuales fueron los tipos de credenciales utilizados para la prueba piloto
