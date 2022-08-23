@@ -52,8 +52,19 @@ Dentro del docker-compose las secciones correspondientes a los contenedores son 
 
 Es necesario incluir en el archivo .env las variables de entorno son requeridas por los contenedores. Ver [.env.example]().
 
-Tambien merece la pena destacar que se decide desplegar DIDI Issuer Frontend para facilitar algunas tareas de mantenimiento, aunque no es necesario para funcionamiento normal.
+También merece la pena destacar que se decide desplegar DIDI Issuer Frontend para facilitar algunas tareas de mantenimiento, aunque no es necesario para funcionamiento normal.
 Por lo que una vez realizadas estas tareas (por ejemplo la creación de registros de delegación), el contenedor puede detenerse para que no consuma recursos.
+
+El despliegue se realiza en una Máquina Virtual (VM) contratado al proveedor [Digital Ocean](https://cloud.digitalocean.com/login).
+Los contenedores que se ejecutan dentro de la VM, junto con las dependecias de otros servicios externos, pueden visualizarse en el siguiente diagrama:
+
+
+![coopsol-didi-deploy drawio](https://user-images.githubusercontent.com/32737769/186159982-c12fbace-f373-481c-852e-9fa06274cc0d.png)
+
+Los componentes de color amarillo son propios de la adaptación para Coopsol. Los que se encuentran en color azul son parte de la solución original del proyecto DIDI.
+
+
+
 
 ## Pasos Post Deployment
 
