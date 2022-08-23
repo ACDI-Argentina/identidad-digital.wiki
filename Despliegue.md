@@ -64,8 +64,6 @@ Los contenedores que se ejecutan dentro de la VM, junto con las dependecias de o
 Los componentes de color amarillo son propios de la adaptación para Coopsol. Los que se encuentran en color azul son parte de la solución original del proyecto DIDI.
 
 
-
-
 ## Pasos Post Deployment
 
 Además de los pasos especificados en [post deployment](https://docs.didi.org.ar/docs/developers/deployment/post-deployment). Es necesario ejecutar los siguientes pasos para que el emisor de coopsol pueda funcionar correctamente.
@@ -96,3 +94,21 @@ COOPSOL_CREATE_USER=true
 COOPSOL_BACKEND_USER=username  
 COOPSOL_BACKEND_PASSWORD=usrpwd  
 ```
+
+
+## Ambientes desplegados
+### Testing
+Actualmente se cuenta con un ambiente de testing desplegado en [https://testing.coopsol-issuer.com.ar](https://testing.coopsol-issuer.com.ar). El mismo es utilizado para desplegar nuevas versiones antes de la promoción de las mismas al ambiente productivo. Las urls de interés del ambiente de testing son las siguientes:  
+Coopsol Frontend - https://testing.coopsol-issuer.com.ar/  
+Coopsol Backend - https://backend-coopsol.testing.coopsol-issuer.com.ar/  
+Didi Issuer Frontend (Desplegado para tareas de mantenimiento) - https://issuer.testing.coopsol-issuer.com.ar/  
+Didi Issuer Backend - https://api.issuer.testing.coopsol-issuer.com.ar/  
+
+
+### Alpha (Producción)
+Para el despliegue del ambiente productivo, solamente es necesario utilizar ops para realizar el despligue, especificando un conjunto de valores apropiados en el archivo de configuración. Para más detalles de como utilizar ops, consultar [Deploy Issuer](https://github.com/ong-bitcoin-argentina/DIDI-SSI-Deploy-issuer).  
+Las urls del ambiente productivo son las siguientes:  
+Coopsol Frontend - https://alpha.coopsol-issuer.com.ar/  
+Coopsol Backend - https://backend-coopsol.alpha.coopsol-issuer.com.ar/  
+Didi Issuer Frontend (Desplegado para tareas de mantenimiento) - https://issuer.alpha.coopsol-issuer.com.ar/  
+Didi Issuer Backend - https://api.alpha.testing.coopsol-issuer.com.ar/  
