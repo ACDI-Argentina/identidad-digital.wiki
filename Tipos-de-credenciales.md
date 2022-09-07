@@ -18,3 +18,10 @@ Las credenciales identitaria y socioeconómica responden a la dimensión social 
 | <img title="Credencial Ecosistemica" alt="Credencial Ecosistemica" width="350" src="https://user-images.githubusercontent.com/32737769/188760263-18662cf1-8438-4de8-a93d-a43588504810.png"/>   |La propuesta de esta credencial tiene un scoring que responde a la interacción con el medio ambiente y su adaptación a los riesgos climáticos. Está pensada solo para usarla para el sector apícola, dado que los otros sectores productivos pueden requerir otras variables a evaluar en el scoring.|
 
 
+
+![annotely_image(8)](https://user-images.githubusercontent.com/32737769/188762733-d7700c20-83f8-47cd-a4e3-31da67ff52d7.png)
+![annotely_image(9)](https://user-images.githubusercontent.com/32737769/188762969-ac775dcc-3194-4490-ae6a-a0c96c6658b4.png)
+![annotely_image(11)](https://user-images.githubusercontent.com/32737769/188763179-59396253-4c42-4c9d-9b79-00ddc0968293.png)
+![annotely_image(12)](https://user-images.githubusercontent.com/32737769/188763267-f442cabb-849a-426f-9d1e-f838aaa13202.png)
+![annotely_image(10)](https://user-images.githubusercontent.com/32737769/188763068-ce44e2dd-9391-4150-b3f7-67045e107002.png)
+![annotely_image(13)](https://user-images.githubusercontent.com/32737769/188763344-3c54b1ec-ea17-4c83-a9ba-35b5f48ff9c7.png)
