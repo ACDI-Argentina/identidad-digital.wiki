@@ -57,7 +57,7 @@ Luego de emitida y transcurridos algunos minutos, la credencial podrá visualiza
 5. Apretar el botón “compartir enlace”  
 ![image](https://user-images.githubusercontent.com/32737769/188765796-09eeb818-3502-4846-9306-512ad989db57.png)
 6. Luego elegir la manera de compartir la credencial. En esta prueba piloto se optó que la forma de compartir sea vía mail. De esta forma se envía el enlace al validador para visualizar la credencial del productor.   
-![image](https://user-images.githubusercontent.com/32737769/188765837-b1ed1d18-74fe-41c0-a776-bb2c114efcfc.png)
+![image](https://user-images.githubusercontent.com/32737769/188766018-edc02fa8-4bb0-4eb5-b2ff-2007488c01fb.png)
 
 
 
