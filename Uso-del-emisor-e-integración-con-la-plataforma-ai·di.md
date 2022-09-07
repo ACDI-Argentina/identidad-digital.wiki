@@ -46,4 +46,20 @@ Luego de emitida y transcurridos algunos minutos, la credencial podrá visualiza
 <img width="350" style="display: block;" src="https://user-images.githubusercontent.com/32737769/188518532-b4655671-45bb-4285-b843-4825a1afee5a.png">  
 
 
+## Compartir credenciales
+1. Se debe apretar el signo (+) que se encuentra abajo a la derecha.  
+![image](https://user-images.githubusercontent.com/32737769/188765560-64d88933-8544-487b-b47d-e0355597de06.png)
+2. Luego presionar compartir  
+![image](https://user-images.githubusercontent.com/32737769/188765613-6907db49-8e90-4203-8269-5c42ac3d75d0.png)
+3. Seleccionar la credencial que se desea compartir  
+![image](https://user-images.githubusercontent.com/32737769/188765740-89214e9a-d9cf-41b8-9f8f-ff244aaf757c.png)
+4. Presionar en la flecha que se encuentra abajo a la derecha  
+5. Apretar el botón “compartir enlace”  
+![image](https://user-images.githubusercontent.com/32737769/188765796-09eeb818-3502-4846-9306-512ad989db57.png)
+6. Luego elegir la manera de compartir la credencial. En esta prueba piloto se optó que la forma de compartir sea vía mail. De esta forma se envía el enlace al validador para visualizar la credencial del productor.   
+![image](https://user-images.githubusercontent.com/32737769/188765837-b1ed1d18-74fe-41c0-a776-bb2c114efcfc.png)
+
+
+
+
 
